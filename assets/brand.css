@@ -1,0 +1,32 @@
+/* Give each official logo a matching surface, even when a shop uses custom colours. */
+.adwc-brand {
+    display: block;
+    flex: none;
+    width: 4.75rem;
+    height: 3.25rem;
+    border: 1px solid #e0e6df;
+    border-radius: 0.375rem;
+    background: #fff url("brand/logo-light-green.webp") center / contain no-repeat;
+}
+
+.adwc-brand--checkout {
+    margin-block: 0.5rem 0.375rem;
+}
+
+.adwc-brand--settings {
+    width: 5.75rem;
+    height: 3.875rem;
+}
+
+.adwc-brand--order {
+    width: 3.75rem;
+    height: 2.625rem;
+}
+
+@media (prefers-color-scheme: dark) {
+    .adwc-brand {
+        border-color: #3d4a44;
+        background-color: #17201b;
+        background-image: url("brand/logo-dark-green.webp");
+    }
+}

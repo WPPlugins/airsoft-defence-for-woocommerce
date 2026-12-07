@@ -1,0 +1,215 @@
+/* WordPress settings and the staff-only order panel. */
+.adwc-settings {
+    max-width: 1120px;
+}
+
+.adwc-admin-brand-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-block: 0.5rem 1rem;
+}
+
+.adwc-settings .adwc-admin-brand-heading h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.adwc-active,
+.adwc-card {
+    box-sizing: border-box;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 18px 20px;
+    background: #fff;
+}
+
+.adwc-active {
+    margin: 12px 0 18px;
+    border-inline-start: 4px solid #2271b1;
+    background: #f5f9ff;
+}
+
+.adwc-active--demo {
+    border-inline-start-color: #996800;
+    background: #fff9e7;
+}
+
+.adwc-active h2,
+.adwc-card h2 {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.adwc-active p:last-child {
+    margin-bottom: 0;
+}
+
+.adwc-eyebrow {
+    margin: 0 0 5px;
+    color: #50575e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.adwc-environment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+    align-items: start;
+    gap: 16px;
+}
+
+.adwc-card-header,
+.adwc-card-actions,
+.adwc-store-selection {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.adwc-card-header {
+    justify-content: space-between;
+    align-items: start;
+}
+
+.adwc-host,
+.adwc-store span,
+.adwc-order-environment {
+    color: #50575e;
+    overflow-wrap: anywhere;
+}
+
+.adwc-host {
+    margin: 3px 0 0;
+}
+
+.adwc-store {
+    display: grid;
+    gap: 2px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: #f6f7f7;
+}
+
+.adwc-card-actions,
+.adwc-store-selection {
+    margin-top: 14px;
+}
+
+.adwc-card-actions form {
+    margin: 0;
+}
+
+.adwc-subsection {
+    margin-top: 16px;
+    border-top: 1px solid #e3e4e6;
+    padding-top: 12px;
+}
+
+.adwc-subsection summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.adwc-manual label {
+    display: grid;
+    margin: 10px 0;
+    gap: 4px;
+}
+
+.adwc-manual input:not([type="submit"]) {
+    width: 100%;
+}
+
+.adwc-checkbox {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+.adwc-checkout-settings {
+    margin-top: 16px;
+}
+
+.adwc-checkout-settings h2 {
+    margin-bottom: 10px;
+}
+
+.adwc-badge {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 3px 9px;
+    background: #f0f0f1;
+    color: #3c434a;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+.adwc-badge--positive {
+    background: #e3f3ea;
+    color: #125b32;
+}
+
+.adwc-badge--attention {
+    background: #fbe9e7;
+    color: #8f271f;
+}
+
+.adwc-order-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.625rem;
+    padding-block: 0.375rem;
+}
+
+.adwc-order-panel > :not(.adwc-brand) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.adwc-order-panel [data-adwc-results] > :first-child {
+    margin-top: 0;
+}
+
+.adwc-order-connection {
+    padding: 0.75rem;
+    border-inline-start: 4px solid #996800;
+    background: #fff9e7;
+    color: #3c434a;
+}
+
+.adwc-order-panel [data-adwc-progress]:empty {
+    display: none;
+}
+
+.adwc-order-snapshot .adwc-badge {
+    margin: 3px 0;
+}
+
+.adwc-order-check {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.35rem;
+    justify-items: start;
+}
+
+.adwc-order-check input,
+.adwc-order-check select {
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    max-width: 23rem;
+}
+
+.adwc-order-check .button {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 0.45rem 0.75rem;
+    line-height: 1.35;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
